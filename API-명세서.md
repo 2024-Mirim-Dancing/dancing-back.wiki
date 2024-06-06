@@ -1,8 +1,8 @@
 ## 유저 추가
-| **POST** /score/{user_id}/{score}
+| **POST** /score/{user_id}/{score}/{teacher}
 
 - 예시 url <br>
-`http://127.0.0.1:8000/score/교동이/8000`
+`http://127.0.0.1:8000/score/교동이/8000/김영철`
 
 ### response 
 - 성공시
@@ -11,6 +11,10 @@
     "message": "Score submitted successfully"
 }
 ```
+- 제시된 선생님 이외의 값이 들어갈 시
+{
+    "detail": "Not Found"
+}
 
 ## 랭킹 불러오기 
 | **GET** /ranking
@@ -20,16 +24,24 @@
 {
     "ranking": [
         {
+            "user_id": "뀨뀽",
+            "score": 400,
+            "teacher": "김윤환"
+        },
+        {
+            "user_id": "뀽",
+            "score": 200,
+            "teacher": "김윤환"
+        },
+        {
+            "user_id": "바보",
+            "score": 100,
+            "teacher": "김윤환"
+        },
+        {
             "user_id": "교동이",
-            "score": 80000
-        },
-        {
-            "user_id": "효니",
-            "score": 60000
-        },
-        {
-            "user_id": "영서닝",
-            "score": 0
+            "score": 7,
+            "teacher": "김영철"
         }
     ]
 }
