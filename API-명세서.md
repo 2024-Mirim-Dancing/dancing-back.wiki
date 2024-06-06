@@ -1,6 +1,9 @@
 ## 유저 추가
 | **POST** /score/{user_id}/{score}/{teacher}
-
+<details>
+  <summary>teacher에 들어갈 수 있는 선생님 값들</summary>
+  김윤환 / 유병석 / 김종성 / 김영철 / 김현수 / 손명수
+</details>
 - 예시 url <br>
 `http://127.0.0.1:8000/score/교동이/8000/김영철`
 
@@ -12,9 +15,11 @@
 }
 ```
 - 제시된 선생님 이외의 값이 들어갈 시
+```
 {
     "detail": "Not Found"
 }
+```
 
 ## 랭킹 불러오기 
 | **GET** /ranking
