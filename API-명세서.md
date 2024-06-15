@@ -6,7 +6,7 @@
 </details>
 
 ex) 예시 url <br>
-`http://127.0.0.1:8000/score/교동이/8000/김영철`
+`http://127.0.0.1:3001/score/교동이/8000/김영철`
 
 ### response 
 - 성공시
@@ -24,6 +24,9 @@ ex) 예시 url <br>
 
 ## 랭킹 불러오기 
 | **GET** /ranking
+
+ex) 예시 url <br>
+`http://127.0.0.1:3001/ranking
 
 ### response
 ```
