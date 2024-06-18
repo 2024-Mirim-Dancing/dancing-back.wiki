@@ -26,7 +26,7 @@ ex) 예시 url <br>
 | **GET** /ranking
 
 ex) 예시 url <br>
-`http://127.0.0.1:3001/ranking
+`http://127.0.0.1:3001/ranking`
 
 ### response
 ```
